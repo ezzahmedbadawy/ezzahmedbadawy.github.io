@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ezzahmedbadawy.github.io/sitemap.xml
