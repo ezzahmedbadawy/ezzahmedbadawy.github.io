@@ -48,3 +48,9 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:30px;border-to
 .tile:hover .ph img{transform:scale(1.04)}
 
 .tile .ph{border:0;border-radius:14px}
+/* real work tiles: fixed aspect per orientation, no span-2 stretching */
+.tile .ph{aspect-ratio:16/9}
+.tile.tall .ph{aspect-ratio:9/16;height:auto}
+.tile.wide .ph{aspect-ratio:16/9;height:auto}
+.tile.wide{grid-column:auto}
+@media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr);align-items:start}.tile .ph{flex:none}}
