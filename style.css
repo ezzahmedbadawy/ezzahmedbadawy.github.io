@@ -54,3 +54,25 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:30px;border-to
 .tile.wide .ph{aspect-ratio:16/9;height:auto}
 .tile.wide{grid-column:auto}
 @media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr);align-items:start}.tile .ph{flex:none}}
+
+/* professional polish: sections, badge, process, about */
+section{scroll-margin-top:84px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--mute);margin-bottom:16px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ecf8e;display:inline-block;flex:none}
+.process{list-style:none;padding:0;margin-top:28px;display:grid;gap:14px}
+.process li{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:var(--panel)}
+.process b{color:var(--acc);font-size:13px;letter-spacing:.08em}
+.process h3{margin:8px 0 6px;font-size:19px}
+.process p{color:var(--mute);font-size:15px}
+@media(min-width:800px){.process{grid-template-columns:repeat(2,1fr)}}
+.about{display:grid;gap:28px;margin-top:6px}
+@media(min-width:860px){.about{grid-template-columns:1.5fr 1fr;align-items:start;gap:40px}}
+.about .sub{margin-top:0}
+.facts{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:13px 18px;border-top:1px solid var(--line);font-size:14px}
+.facts li:first-child{border-top:0}
+.facts li span{color:var(--mute)}
+.facts li b{font-weight:600}
+footer{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
