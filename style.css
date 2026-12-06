@@ -76,3 +76,9 @@ section{scroll-margin-top:84px}
 footer{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* work tiles: type chip + one-line description */
+.tile .ph{position:relative}
+.tile .tag{position:absolute;inset-inline-start:10px;top:10px;background:rgba(10,10,12,.78);border:1px solid rgba(255,255,255,.18);color:#fff;font-size:11px;line-height:1;padding:6px 10px;border-radius:999px;letter-spacing:.02em;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tile .meta{margin-top:4px}
+.tile .what{color:#b9b9c0;font-size:13.5px;line-height:1.6;margin-top:6px}
