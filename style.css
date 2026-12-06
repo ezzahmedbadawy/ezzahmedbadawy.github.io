@@ -84,6 +84,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 .tile .what{color:#b9b9c0;font-size:13.5px;line-height:1.6;margin-top:6px}
 
 /* mixed portrait/landscape tiles: pack in columns, no row gaps */
-.grid{display:block;column-count:2;column-gap:18px}
-@media(min-width:800px){.grid{column-count:3}}
+.grid{display:block;column-count:1;column-gap:18px}
+@media(min-width:640px){.grid{column-count:2}}
+@media(min-width:900px){.grid{column-count:3}}
 .tile{display:block;break-inside:avoid;margin:0 0 24px;padding:0}
